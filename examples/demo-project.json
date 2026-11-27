@@ -1,0 +1,1380 @@
+{
+  "format": "dcim-project-v1",
+  "name": "虚构机房示例",
+  "data": {
+    "rooms": [
+      {
+        "id": "demo-room",
+        "name": "示例机房",
+        "width": 10000,
+        "depth": 7000,
+        "height": 3000,
+        "powerCapacity": 50000,
+        "coolingCapacity": 36000,
+        "otherHeat": 2000,
+        "racks": [
+          {
+            "id": "rack-A01",
+            "name": "A01",
+            "x": 2200,
+            "y": 1500,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "south",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "A01-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "A01-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-A01-0",
+                "name": "A01-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 252,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "A01-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "A01-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-A01-1",
+                "name": "A01-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 408,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "A01-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "A01-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-A01-2",
+                "name": "A01-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 570,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "A01-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "A01-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-A01-3",
+                "name": "A01-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 120,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "A01-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "A01-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-A01-4",
+                "name": "A01-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 300,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "A01-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "A01-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-A01-5",
+                "name": "A01-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 870,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "A01-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "A01-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rack-A02",
+            "name": "A02",
+            "x": 2900,
+            "y": 1500,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "south",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "A02-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "A02-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-A02-0",
+                "name": "A02-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 336,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "A02-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "A02-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-A02-1",
+                "name": "A02-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 544,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "A02-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "A02-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-A02-2",
+                "name": "A02-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 760,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "A02-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "A02-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-A02-3",
+                "name": "A02-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 160,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "A02-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "A02-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-A02-4",
+                "name": "A02-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 400,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "A02-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "A02-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-A02-5",
+                "name": "A02-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 1160,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "A02-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "A02-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rack-A03",
+            "name": "A03",
+            "x": 3600,
+            "y": 1500,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "south",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "A03-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "A03-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-A03-0",
+                "name": "A03-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 420,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "A03-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "A03-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-A03-1",
+                "name": "A03-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 680,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "A03-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "A03-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-A03-2",
+                "name": "A03-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 950,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "A03-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "A03-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-A03-3",
+                "name": "A03-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 200,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "A03-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "A03-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-A03-4",
+                "name": "A03-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 500,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "A03-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "A03-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-A03-5",
+                "name": "A03-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 1450,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "A03-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "A03-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rack-A04",
+            "name": "A04",
+            "x": 4300,
+            "y": 1500,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "south",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "A04-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "A04-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-A04-0",
+                "name": "A04-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 525,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "A04-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "A04-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-A04-1",
+                "name": "A04-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 850,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "A04-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "A04-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-A04-2",
+                "name": "A04-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 1188,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "A04-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "A04-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-A04-3",
+                "name": "A04-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 250,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "A04-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "A04-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-A04-4",
+                "name": "A04-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 625,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "A04-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "A04-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-A04-5",
+                "name": "A04-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 1813,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "A04-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "A04-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rack-B01",
+            "name": "B01",
+            "x": 2200,
+            "y": 4200,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "north",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "B01-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "B01-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-B01-0",
+                "name": "B01-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 273,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "B01-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "B01-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-B01-1",
+                "name": "B01-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 442,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "B01-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "B01-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-B01-2",
+                "name": "B01-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 618,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "B01-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "B01-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-B01-3",
+                "name": "B01-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 130,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "B01-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "B01-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-B01-4",
+                "name": "B01-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 325,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "B01-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "B01-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-B01-5",
+                "name": "B01-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 943,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "B01-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "B01-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rack-B02",
+            "name": "B02",
+            "x": 2900,
+            "y": 4200,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "north",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "B02-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "B02-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-B02-0",
+                "name": "B02-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 357,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "B02-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "B02-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-B02-1",
+                "name": "B02-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 578,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "B02-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "B02-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-B02-2",
+                "name": "B02-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 808,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "B02-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "B02-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-B02-3",
+                "name": "B02-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 170,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "B02-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "B02-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-B02-4",
+                "name": "B02-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 425,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "B02-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "B02-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-B02-5",
+                "name": "B02-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 1233,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "B02-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "B02-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rack-B03",
+            "name": "B03",
+            "x": 3600,
+            "y": 4200,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "north",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "B03-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "B03-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-B03-0",
+                "name": "B03-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 441,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "B03-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "B03-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-B03-1",
+                "name": "B03-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 714,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "B03-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "B03-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-B03-2",
+                "name": "B03-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 998,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "B03-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "B03-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-B03-3",
+                "name": "B03-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 210,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "B03-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "B03-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-B03-4",
+                "name": "B03-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 525,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "B03-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "B03-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-B03-5",
+                "name": "B03-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 1523,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "B03-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "B03-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rack-B04",
+            "name": "B04",
+            "x": 4300,
+            "y": 4200,
+            "width": 600,
+            "depth": 1000,
+            "u": 42,
+            "facing": "north",
+            "powerNode": "power-node",
+            "pdus": [
+              {
+                "id": "B04-L",
+                "side": "L",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              },
+              {
+                "id": "B04-R",
+                "side": "R",
+                "phase": "single",
+                "voltage": 220,
+                "current": 32,
+                "socketCount": 24
+              }
+            ],
+            "devices": [
+              {
+                "id": "device-B04-0",
+                "name": "B04-Compute-01",
+                "type": "server",
+                "start": 3,
+                "height": 2,
+                "power": 546,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-01",
+                "powerConnections": [
+                  {
+                    "pduId": "B04-L",
+                    "socket": 1
+                  },
+                  {
+                    "pduId": "B04-R",
+                    "socket": 1
+                  }
+                ]
+              },
+              {
+                "id": "device-B04-1",
+                "name": "B04-Compute-02",
+                "type": "server",
+                "start": 7,
+                "height": 2,
+                "power": 884,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-02",
+                "powerConnections": [
+                  {
+                    "pduId": "B04-L",
+                    "socket": 2
+                  },
+                  {
+                    "pduId": "B04-R",
+                    "socket": 2
+                  }
+                ]
+              },
+              {
+                "id": "device-B04-2",
+                "name": "B04-Storage",
+                "type": "storage",
+                "start": 11,
+                "height": 4,
+                "power": 1235,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Storage",
+                "powerConnections": [
+                  {
+                    "pduId": "B04-L",
+                    "socket": 3
+                  },
+                  {
+                    "pduId": "B04-R",
+                    "socket": 3
+                  }
+                ]
+              },
+              {
+                "id": "device-B04-3",
+                "name": "B04-Switch",
+                "type": "switch",
+                "start": 17,
+                "height": 2,
+                "power": 260,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Switch",
+                "powerConnections": [
+                  {
+                    "pduId": "B04-L",
+                    "socket": 4
+                  },
+                  {
+                    "pduId": "B04-R",
+                    "socket": 4
+                  }
+                ]
+              },
+              {
+                "id": "device-B04-4",
+                "name": "B04-Compute-03",
+                "type": "server",
+                "start": 23,
+                "height": 2,
+                "power": 650,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "Compute-03",
+                "powerConnections": [
+                  {
+                    "pduId": "B04-L",
+                    "socket": 5
+                  },
+                  {
+                    "pduId": "B04-R",
+                    "socket": 5
+                  }
+                ]
+              },
+              {
+                "id": "device-B04-5",
+                "name": "B04-GPU-Node",
+                "type": "server",
+                "start": 30,
+                "height": 4,
+                "power": 1885,
+                "powerFactor": 0.92,
+                "vendor": "Demo",
+                "model": "GPU-Node",
+                "powerConnections": [
+                  {
+                    "pduId": "B04-L",
+                    "socket": 6
+                  },
+                  {
+                    "pduId": "B04-R",
+                    "socket": 6
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "facilities": [
+          {
+            "id": "demo-ac-1",
+            "kind": "ac",
+            "name": "空调-01",
+            "x": 900,
+            "y": 1500,
+            "width": 600,
+            "depth": 1000,
+            "physicalHeight": 2000,
+            "reference": {
+              "breakers": []
+            }
+          },
+          {
+            "id": "demo-ac-2",
+            "kind": "ac",
+            "name": "空调-02",
+            "x": 900,
+            "y": 4200,
+            "width": 600,
+            "depth": 1000,
+            "physicalHeight": 2000,
+            "reference": {
+              "breakers": []
+            }
+          },
+          {
+            "id": "demo-power",
+            "kind": "powerCabinet",
+            "name": "列头配电柜",
+            "x": 6200,
+            "y": 1500,
+            "width": 600,
+            "depth": 1000,
+            "physicalHeight": 2000,
+            "reference": {
+              "breakers": []
+            }
+          }
+        ],
+        "coolingUnits": [
+          {
+            "id": "cool-1",
+            "facilityId": "demo-ac-1",
+            "name": "空调-01",
+            "status": "运行",
+            "capacity": 18000
+          },
+          {
+            "id": "cool-2",
+            "facilityId": "demo-ac-2",
+            "name": "空调-02",
+            "status": "运行",
+            "capacity": 18000
+          }
+        ],
+        "powerNodes": [
+          {
+            "id": "power-node",
+            "facilityId": "demo-power",
+            "name": "列头配电柜",
+            "kind": "配电",
+            "parent": null,
+            "capacity": 50000,
+            "breakers": []
+          }
+        ],
+        "microModules": [
+          {
+            "id": "demo-module",
+            "name": "示例微模块 A",
+            "memberIds": [
+              "rack-A01",
+              "rack-A02",
+              "rack-A03",
+              "rack-A04",
+              "demo-ac-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "deviceModels": [
+      {
+        "id": "model-compute",
+        "name": "通用计算节点",
+        "type": "server",
+        "height": 2,
+        "power": 650,
+        "powerFactor": 0.92,
+        "vendor": "Demo",
+        "model": "Compute"
+      },
+      {
+        "id": "model-storage",
+        "name": "通用存储节点",
+        "type": "storage",
+        "height": 4,
+        "power": 950,
+        "powerFactor": 0.92,
+        "vendor": "Demo",
+        "model": "Storage"
+      }
+    ],
+    "customDeviceTypes": []
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "synthetic-module",
+  "name": "测试微模块",
+  "layout": {
+    "cabinetW": 600,
+    "cabinetD": 1000,
+    "cabinetH": 2000,
+    "coldAisleW": 1600,
+    "uHeightMm": 44.45
+  },
+  "cabinets": [
+    {
+      "id": "A10",
+      "row": "A",
+      "index": 10,
+      "kind": "rack",
+      "label": "A10",
+      "capacityU": 42,
+      "pdus": [
+        {
+          "id": "A10-L",
+          "side": "L",
+          "phase": "single",
+          "voltage": 220,
+          "current": 32,
+          "socketCount": 24
+        },
+        {
+          "id": "A10-R",
+          "side": "R",
+          "phase": "single",
+          "voltage": 220,
+          "current": 32,
+          "socketCount": 24
+        }
+      ],
+      "units": [
+        {
+          "id": "a-host",
+          "name": "示例服务器 A",
+          "startU": 4,
+          "uHeight": 2,
+          "type": "server",
+          "power": 400,
+          "powerFactor": 0.9,
+          "powerConnections": [
+            {
+              "pduId": "A10-L",
+              "socket": 1
+            },
+            {
+              "pduId": "A10-R",
+              "socket": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "row": "B",
+      "index": 10,
+      "kind": "rack",
+      "label": "B10",
+      "capacityU": 42,
+      "pdus": [
+        {
+          "id": "B10-L",
+          "side": "L",
+          "phase": "single",
+          "voltage": 220,
+          "current": 32,
+          "socketCount": 24
+        },
+        {
+          "id": "B10-R",
+          "side": "R",
+          "phase": "single",
+          "voltage": 220,
+          "current": 32,
+          "socketCount": 24
+        }
+      ],
+      "units": [
+        {
+          "id": "b-host",
+          "name": "示例服务器 B",
+          "startU": 4,
+          "uHeight": 2,
+          "type": "server",
+          "power": 600,
+          "powerFactor": 0.9,
+          "powerConnections": [
+            {
+              "pduId": "B10-L",
+              "socket": 1
+            },
+            {
+              "pduId": "B10-R",
+              "socket": 1
+            }
+          ]
+        },
+        {
+          "id": "b-switch",
+          "name": "示例网络交换机",
+          "startU": 12,
+          "uHeight": 2,
+          "type": "switch",
+          "power": 180,
+          "powerFactor": 0.95,
+          "powerConnections": [
+            {
+              "pduId": "B10-L",
+              "socket": 2
+            },
+            {
+              "pduId": "B10-R",
+              "socket": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B17",
+      "row": "B",
+      "index": 17,
+      "kind": "rack",
+      "label": "B17",
+      "capacityU": 42,
+      "pdus": [],
+      "units": [
+        {
+          "id": "legacy-broken",
+          "name": "接线异常示例",
+          "startU": 8,
+          "uHeight": 2,
+          "type": "server",
+          "power": null,
+          "powerConnections": [
+            {
+              "pduId": "nonexistent-pdu",
+              "socket": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A19",
+      "row": "A",
+      "index": 19,
+      "kind": "powerCabinet",
+      "label": "示例配电柜",
+      "capacityU": 0,
+      "units": [],
+      "breakers": []
+    },
+    {
+      "id": "B19",
+      "row": "B",
+      "index": 19,
+      "kind": "ac",
+      "label": "示例空调",
+      "capacityU": 0,
+      "units": [],
+      "acSpec": {
+        "status": "running",
+        "coolingCapacityKW": 20,
+        "shr": 0.9
+      }
+    }
+  ]
+}
